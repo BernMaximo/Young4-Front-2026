@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+main {
+  width: 100%;
+  max-width: 580px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #0f172a;
+}
+
+h3 {
+  font-size: 1.05rem;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+/* Login */
+.login-box {
+  max-width: 380px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.subtitulo {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin: 8px 0 24px;
+}
+
+/* Topo Dashboard */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+/* Cards de Resumo */
+.card-resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.resumo-item {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 16px 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.resumo-item span {
+  display: block;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.resumo-item strong {
+  font-size: 1.1rem;
+}
+
+/* Formulários */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.linha-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #10b981;
+  background-color: #ffffff;
+}
+
+/* Botões */
+button {
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background-color: #10b981;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #059669;
+}
+
+.btn-sair {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.btn-sair:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-excluir {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+
+.btn-excluir:hover {
+  background-color: #fecaca;
+}
+
+/* Lista de Histórico */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+li small {
+  display: block;
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.item-direita {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+/* Cores de status e erro */
+.verde {
+  color: #059669;
+}
+
+.vermelho {
+  color: #dc2626;
+}
+
+.erro {
+  color: #b91c1c;
+  background-color: #fef2f2;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
